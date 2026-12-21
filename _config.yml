@@ -1,0 +1,16 @@
+title: 小站笔记
+subtitle: 记录折腾技术的过程
+description: 个人博客，记录建站、编程和日常学习。
+author: SuperHighand
+language: zh-CN
+timezone: Asia/Shanghai
+
+url: https://superhighand.github.io
+permalink: posts/:name/
+theme: fluid
+per_page: 10
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  wrap: true
+  hljs: false

@@ -1,0 +1,31 @@
+navbar:
+  blog_title: 小站笔记
+  menu:
+    - { key: home, link: /, icon: "iconfont icon-home-fill" }
+    - { key: archive, name: 时间轴, link: /archives/, icon: "iconfont icon-archive-fill" }
+    - { key: category, link: /categories/, icon: "iconfont icon-category-fill" }
+    - { key: tag, link: /tags/, icon: "iconfont icon-tags-fill" }
+    - { key: about, link: /about/, icon: "iconfont icon-user-fill" }
+    - { key: links, link: /links/, icon: "iconfont icon-link-fill" }
+index:
+  banner_img_height: 62
+  slogan:
+    text: 记录折腾技术的过程
+about:
+  name: SuperHighand
+  intro: 喜欢动手搭点东西。
+  icons: []
+links:
+  items:
+    - title: Hexo
+      intro: 博客框架中文文档
+      link: https://hexo.io/zh-cn/docs/
+      avatar: /img/avatar.png
+    - title: Fluid
+      intro: 主题设置手册
+      link: https://hexo.fluid-dev.com/docs/
+      avatar: /img/fluid.png
+footer:
+  content: |
+    <a href="https://hexo.io/" target="_blank" rel="noopener">Hexo</a>
+    · <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="noopener">Fluid</a>
